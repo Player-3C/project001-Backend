@@ -70,3 +70,4 @@ const headerRoutes = require("./routes/headerRoutes");
 
 app.use("/api/header", headerRoutes);
 
+export default app;
