@@ -19,10 +19,10 @@ app.get("/", (req, res) => {
 // Admin routes
 app.use("/api/admin", adminRoutes);
 
-// const PORT = process.env.PORT || 5000;
-// app.listen(PORT, () => {
-//   console.log(`Server running on port ${PORT}`);
-// });
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
 
 // Hero routes
 const heroRoutes = require("./routes/heroRoutes");
@@ -70,4 +70,4 @@ const headerRoutes = require("./routes/headerRoutes");
 
 app.use("/api/header", headerRoutes);
 
-export default app;
+// export default app;
